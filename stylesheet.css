@@ -1,0 +1,31 @@
+/* stylesheet.css für adb-mirror@ede */
+/* © 2025 ede – Branding und Design */
+
+.adb-header {
+    font-weight: bold;
+    font-size: 12pt;
+    color: #4CAF50; /* Grün für Android-Feeling */
+    padding: 6px;
+    background: linear-gradient(to right, #2E7D32, #66BB6A);
+    border-radius: 4px;
+    margin-bottom: 4px;
+}
+
+.popup-menu-item {
+    font-size: 10pt;
+}
+
+.popup-menu-item:hover {
+    background-color: #E8F5E9; /* sanftes Grün beim Hover */
+    color: #1B5E20;
+}
+
+#panel .applet-label {
+    font-weight: bold;
+    color: #4CAF50;
+}
+
+#panel .applet-icon {
+    icon-size: 18px;
+    color: #4CAF50;
+}

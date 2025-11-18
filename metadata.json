@@ -1,0 +1,10 @@
+{
+  "uuid": "adb-mirror@ede",
+  "name": "ADB Mirror by ede",
+  "description": "Verbinde dein Android-Gerät per ADB und spiegele den Bildschirm mit scrcpy. © ede",
+  "version": 2,
+  "max-instances": 1,
+  "icon": "icon.png",
+  "author": "ede",
+  "website": "https://github.com/ede"
+}

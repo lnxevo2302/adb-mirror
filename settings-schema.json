@@ -1,0 +1,12 @@
+{
+  "deviceIp": { "type": "string", "default": "", "description": "Geräte-IP für WLAN-ADB" },
+  "scrcpyResolution": { "type": "string", "default": "1280", "description": "Maximale Auflösung" },
+  "scrcpyBitrate": { "type": "string", "default": "8M", "description": "Bitrate" },
+  "scrcpyWindowTitle": { "type": "string", "default": "Phone Mirror", "description": "Fenstertitel" },
+  "scrcpyNoControl": { "type": "bool", "default": false, "description": "Nur Anzeige" },
+  "scrcpyAudio": { "type": "bool", "default": true, "description": "Audio spiegeln" },
+  "scrcpyMaxFps": { "type": "string", "default": "", "description": "Maximale FPS" },
+  "scrcpyFullscreen": { "type": "bool", "default": false, "description": "Fullscreen starten" },
+  "scrcpyRecordPath": { "type": "string", "default": "", "description": "Pfad für Screenrecording" },
+  "scrcpyOrientation": { "type": "string", "default": "", "description": "Rotation erzwingen (0-3)" }
+}
